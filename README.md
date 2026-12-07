@@ -41,9 +41,25 @@ The agent needs the GitHub CLI (`gh`) or another way to read the repositories.
 
 Get approval from whoever owns your security and legal policies before pointing an agent at private repositories. Use a read-only token.
 
+## Competitors or peers
+
+Public bodies don't have competitors, so compare with peers instead. The comparison is fairest when both organisations work in the open.
+
 ## Competitors with closed code
 
 Most competitors will not publish their code. The skill uses public signals instead: open-source repos, API docs, changelogs, release notes, app store history, status pages, engineering blogs and job adverts. The report says where the evidence is thinner.
+
+## How accurate is it?
+
+The skill rechecks its three strongest claims before it writes the report. Do the same yourself: pick a few findings and look at the repos they came from. Treat the report as a first draft for a conversation, not a verdict.
+
+## What it can't see
+
+It reads what is in GitHub. It will miss work in other places, such as GitLab or Azure DevOps, private monorepos it can't open, vendors' code, and work tracked in Jira rather than in issues. A repo that looks abandoned may have been a deliberate spike. The report ends with a note on what it could not see.
+
+## How long it takes
+
+A first pass on one organisation that works in the open takes an afternoon. Private estates take longer, mostly because of getting access approved. Large organisations with hundreds of repos will cost more in model usage, so start with the repos that matter most.
 
 ## Licence
 
